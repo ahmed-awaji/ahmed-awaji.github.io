@@ -81,6 +81,30 @@
 
         section { margin-bottom: 2rem; min-width: 0; scroll-margin-top: 90px; }
 
+        .notice-banner {
+            background: linear-gradient(90deg, rgba(0, 255, 204, 0.12), rgba(0, 210, 255, 0.12));
+            border: 1px solid var(--accent-neon);
+            border-radius: 12px;
+            padding: 0.8rem 1.15rem;
+            margin-bottom: 1rem;
+            color: var(--text-main);
+            font-size: 0.96rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.6rem;
+            text-align: center;
+            box-shadow: 0 0 14px rgba(0, 255, 204, 0.14);
+        }
+        .notice-banner i {
+            color: var(--accent-neon);
+            font-size: 1.05rem;
+        }
+        .notice-banner strong {
+            color: var(--accent-neon);
+        }
+
         .sections-grid {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -410,6 +434,10 @@
             <div class="section-header">
                 <div class="section-title"><i class="fa-solid fa-book-bookmark"></i> خرائط المعرفة وقاعدة WEKNOW الشاملة</div>
                 <input type="text" id="knowledgeSearch" class="search-box" placeholder="ابحث في قاعدة المعرفة..." onkeyup="filterTable('knowledgeTable', 'knowledgeSearch')">
+            </div>
+            <div class="notice-banner" dir="ltr">
+                <i class="fa-solid fa-bullhorn"></i>
+                <span><strong>Huawei Service Month</strong>, running from 10 December 2026 until 10 January 2027.</span>
             </div>
             <div class="table-container">
                 <table id="knowledgeTable">
@@ -1012,6 +1040,10 @@ Thank you for your understanding. We remain committed to providing you with the 
             { domain: "MEA", category: "PC", id: "ar-eg-map15996461", title: "خريطة المعارف في مجال المنتج - الحاسبات الشخصية [MEA]", url: "" },
             { domain: "MEA", category: "Cloud Service", id: "ar-eg-map15996610", title: "خريطة المعارف مجال الخدمة السحابية [MEA]", url: "" },
             { domain: "MEA", category: "Router/MBB", id: "ar-eg-map15996581", title: "خريطة المعرفة بالمنتج - الموجّهات ومنتجات MBB [MEA]", url: "" },
+            { domain: "Service Month", category: "English", id: "en-us16128105", title: "KSA: HUAWEI Service Month FAQ's", url: "https://consumer-tkb.huawei.com/weknow/index.html#!a/detail.html?contextNo=en-us16128105" },
+            { domain: "Service Month", category: "English", id: "en-us16128111", title: "KSA: HUAWEI Service Month Terms and Conditions", url: "https://consumer-tkb.huawei.com/weknow/index.html#!a/detail.html?contextNo=en-us16128111" },
+            { domain: "Service Month", category: "Arabic", id: "ar-eg16128111", title: "السعودية: الشروط والأحكام الخاصة بشهر خدمات هواوي (HUAWEI Service Month)", url: "https://consumer-tkb.huawei.com/weknow/index.html#!a/detail.html?contextNo=ar-eg16128111" },
+            { domain: "Service Month", category: "Arabic", id: "ar-eg16128105", title: 'السعودية: الأسئلة الشائعة حول "شهر خدمات هواوي"', url: "https://consumer-tkb.huawei.com/weknow/index.html#!a/detail.html?contextNo=ar-eg16128105" },
             { domain: "IOT", category: "Wi-Fi channels", id: "en-us15806351", title: "How do I optimize my Wi-Fi channels of my HUAWEI router", url: "https://consumer-tkb.huawei.com/weknow/index.html#!a/detail.html?contextNo=en-us15806351" },
             { domain: "Phone & Tablet", category: "Wi-Fi network", id: "en-us00409842", title: "Unable to access the Internet after connecting my HUAWEI phone/tablet to a Wi-Fi network", url: "https://consumer-tkb.huawei.com/weknow/index.html#!a/detail.html?contextNo=en-us00409842" },
             { domain: "Wearable", category: "Workout route", id: "en-us15856822", title: "Workout route syncing to your HUAWEI watch", url: "https://consumer-tkb.huawei.com/weknow/index.html#!a/detail.html?contextNo=en-us15856822" },
@@ -1439,4 +1471,4 @@ Huawei Customer Service Center
         }
     </script>
 </body>
-                      </html>
+</html>
